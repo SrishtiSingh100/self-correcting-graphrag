@@ -1,0 +1,443 @@
+[
+  {
+    "subject": "AlphaTech Holdings",
+    "relation": "ACQUIRED",
+    "object": "Nexis Logistics Ltd.",
+    "source": "tmpdd453iz3.pdf",
+    "page": 1,
+    "evidence": "Company Acquisition Report Document ID: ACQ-2025-014 Date: 18 March 2025 Transaction overview AlphaTech Holdings completed the acquisition of a 65% controlling stake in Nexis Logistics Ltd. on 12 March 2025. The transaction gives AlphaTech majority ownership and the right to appoint three of the five members of Nexis Logistics' board. Company details AlphaTech Holdings is a technology and investment company headquartered in New Delhi, India. Nexis Logistics Ltd. is a logistics and supply-chain company headquartered in Mumbai, India. Transaction facts - Acquirer: AlphaTech Holdings - Acquired company: Nexis Logistics Ltd. - Ownership acquired: 65% - Completion date: 12 March 2025 - Transaction value: USD 48 million The acquisition was undertaken to expand AlphaTech's logistics and international supply-chain operations. The remaining 35% of Nexis Logistics is held by existing shareholders.",
+    "chunk_id": "2fe300815bff762d_p1_c0"
+  },
+  {
+    "subject": "AlphaTech Holdings",
+    "relation": "OWNERSHIP_PERCENTAGE",
+    "object": "65%",
+    "source": "tmpdd453iz3.pdf",
+    "page": 1,
+    "evidence": "Company Acquisition Report Document ID: ACQ-2025-014 Date: 18 March 2025 Transaction overview AlphaTech Holdings completed the acquisition of a 65% controlling stake in Nexis Logistics Ltd. on 12 March 2025. The transaction gives AlphaTech majority ownership and the right to appoint three of the five members of Nexis Logistics' board. Company details AlphaTech Holdings is a technology and investment company headquartered in New Delhi, India. Nexis Logistics Ltd. is a logistics and supply-chain company headquartered in Mumbai, India. Transaction facts - Acquirer: AlphaTech Holdings - Acquired company: Nexis Logistics Ltd. - Ownership acquired: 65% - Completion date: 12 March 2025 - Transaction value: USD 48 million The acquisition was undertaken to expand AlphaTech's logistics and international supply-chain operations. The remaining 35% of Nexis Logistics is held by existing shareholders.",
+    "chunk_id": "2fe300815bff762d_p1_c0"
+  },
+  {
+    "subject": "AlphaTech Holdings",
+    "relation": "HEADQUARTERED_IN",
+    "object": "New Delhi, India",
+    "source": "tmpdd453iz3.pdf",
+    "page": 1,
+    "evidence": "Company Acquisition Report Document ID: ACQ-2025-014 Date: 18 March 2025 Transaction overview AlphaTech Holdings completed the acquisition of a 65% controlling stake in Nexis Logistics Ltd. on 12 March 2025. The transaction gives AlphaTech majority ownership and the right to appoint three of the five members of Nexis Logistics' board. Company details AlphaTech Holdings is a technology and investment company headquartered in New Delhi, India. Nexis Logistics Ltd. is a logistics and supply-chain company headquartered in Mumbai, India. Transaction facts - Acquirer: AlphaTech Holdings - Acquired company: Nexis Logistics Ltd. - Ownership acquired: 65% - Completion date: 12 March 2025 - Transaction value: USD 48 million The acquisition was undertaken to expand AlphaTech's logistics and international supply-chain operations. The remaining 35% of Nexis Logistics is held by existing shareholders.",
+    "chunk_id": "2fe300815bff762d_p1_c0"
+  },
+  {
+    "subject": "Nexis Logistics Ltd.",
+    "relation": "HEADQUARTERED_IN",
+    "object": "Mumbai, India",
+    "source": "tmpdd453iz3.pdf",
+    "page": 1,
+    "evidence": "Company Acquisition Report Document ID: ACQ-2025-014 Date: 18 March 2025 Transaction overview AlphaTech Holdings completed the acquisition of a 65% controlling stake in Nexis Logistics Ltd. on 12 March 2025. The transaction gives AlphaTech majority ownership and the right to appoint three of the five members of Nexis Logistics' board. Company details AlphaTech Holdings is a technology and investment company headquartered in New Delhi, India. Nexis Logistics Ltd. is a logistics and supply-chain company headquartered in Mumbai, India. Transaction facts - Acquirer: AlphaTech Holdings - Acquired company: Nexis Logistics Ltd. - Ownership acquired: 65% - Completion date: 12 March 2025 - Transaction value: USD 48 million The acquisition was undertaken to expand AlphaTech's logistics and international supply-chain operations. The remaining 35% of Nexis Logistics is held by existing shareholders.",
+    "chunk_id": "2fe300815bff762d_p1_c0"
+  },
+  {
+    "subject": "AlphaTech Holdings",
+    "relation": "ACQUISITION_DATE",
+    "object": "12 March 2025",
+    "source": "tmpdd453iz3.pdf",
+    "page": 1,
+    "evidence": "Company Acquisition Report Document ID: ACQ-2025-014 Date: 18 March 2025 Transaction overview AlphaTech Holdings completed the acquisition of a 65% controlling stake in Nexis Logistics Ltd. on 12 March 2025. The transaction gives AlphaTech majority ownership and the right to appoint three of the five members of Nexis Logistics' board. Company details AlphaTech Holdings is a technology and investment company headquartered in New Delhi, India. Nexis Logistics Ltd. is a logistics and supply-chain company headquartered in Mumbai, India. Transaction facts - Acquirer: AlphaTech Holdings - Acquired company: Nexis Logistics Ltd. - Ownership acquired: 65% - Completion date: 12 March 2025 - Transaction value: USD 48 million The acquisition was undertaken to expand AlphaTech's logistics and international supply-chain operations. The remaining 35% of Nexis Logistics is held by existing shareholders.",
+    "chunk_id": "2fe300815bff762d_p1_c0"
+  },
+  {
+    "subject": "AlphaTech Holdings",
+    "relation": "TRANSACTION_VALUE",
+    "object": "USD 48 million",
+    "source": "tmpdd453iz3.pdf",
+    "page": 1,
+    "evidence": "Company Acquisition Report Document ID: ACQ-2025-014 Date: 18 March 2025 Transaction overview AlphaTech Holdings completed the acquisition of a 65% controlling stake in Nexis Logistics Ltd. on 12 March 2025. The transaction gives AlphaTech majority ownership and the right to appoint three of the five members of Nexis Logistics' board. Company details AlphaTech Holdings is a technology and investment company headquartered in New Delhi, India. Nexis Logistics Ltd. is a logistics and supply-chain company headquartered in Mumbai, India. Transaction facts - Acquirer: AlphaTech Holdings - Acquired company: Nexis Logistics Ltd. - Ownership acquired: 65% - Completion date: 12 March 2025 - Transaction value: USD 48 million The acquisition was undertaken to expand AlphaTech's logistics and international supply-chain operations. The remaining 35% of Nexis Logistics is held by existing shareholders.",
+    "chunk_id": "2fe300815bff762d_p1_c0"
+  },
+  {
+    "subject": "Nexis Logistics Ltd.",
+    "relation": "REMAINING_SHAREHOLDING",
+    "object": "35%",
+    "source": "tmpdd453iz3.pdf",
+    "page": 1,
+    "evidence": "Company Acquisition Report Document ID: ACQ-2025-014 Date: 18 March 2025 Transaction overview AlphaTech Holdings completed the acquisition of a 65% controlling stake in Nexis Logistics Ltd. on 12 March 2025. The transaction gives AlphaTech majority ownership and the right to appoint three of the five members of Nexis Logistics' board. Company details AlphaTech Holdings is a technology and investment company headquartered in New Delhi, India. Nexis Logistics Ltd. is a logistics and supply-chain company headquartered in Mumbai, India. Transaction facts - Acquirer: AlphaTech Holdings - Acquired company: Nexis Logistics Ltd. - Ownership acquired: 65% - Completion date: 12 March 2025 - Transaction value: USD 48 million The acquisition was undertaken to expand AlphaTech's logistics and international supply-chain operations. The remaining 35% of Nexis Logistics is held by existing shareholders.",
+    "chunk_id": "2fe300815bff762d_p1_c0"
+  },
+  {
+    "subject": "AlphaTech Holdings",
+    "relation": "REPORTED_ANNUAL_REVENUE",
+    "object": "USD 120 million",
+    "source": "tmpgxcu927r.pdf",
+    "page": 1,
+    "evidence": "AlphaTech Financial Report Document ID: FIN-2025-008 Reporting period: Financial year ended 31 December 2025 Financial highlights AlphaTech Holdings reported annual revenue of USD 120 million for the financial year ended 31 December 2025. Its reported operating profit was USD 18 million. Selected figures - Annual revenue: USD 120 million - Operating profit: USD 18 million - Logistics and infrastructure investment allocation: USD 12 million - Reporting currency: United States dollars (USD) The investment allocation includes planned technology upgrades and logistics network expansion. The figures in this training document are fictional and are intended only for testing document retrieval and question answering. The report was prepared by AlphaTech Holdings' fictional Finance and Strategy Department.",
+    "chunk_id": "67a2176f074e03c2_p1_c0"
+  },
+  {
+    "subject": "AlphaTech Holdings",
+    "relation": "REPORTED_OPERATING_PROFIT",
+    "object": "USD 18 million",
+    "source": "tmpgxcu927r.pdf",
+    "page": 1,
+    "evidence": "AlphaTech Financial Report Document ID: FIN-2025-008 Reporting period: Financial year ended 31 December 2025 Financial highlights AlphaTech Holdings reported annual revenue of USD 120 million for the financial year ended 31 December 2025. Its reported operating profit was USD 18 million. Selected figures - Annual revenue: USD 120 million - Operating profit: USD 18 million - Logistics and infrastructure investment allocation: USD 12 million - Reporting currency: United States dollars (USD) The investment allocation includes planned technology upgrades and logistics network expansion. The figures in this training document are fictional and are intended only for testing document retrieval and question answering. The report was prepared by AlphaTech Holdings' fictional Finance and Strategy Department.",
+    "chunk_id": "67a2176f074e03c2_p1_c0"
+  },
+  {
+    "subject": "AlphaTech Holdings",
+    "relation": "LOGISTICS_AND_INFRASTRUCTURE_INVESTMENT_ALLOCATION",
+    "object": "USD 12 million",
+    "source": "tmpgxcu927r.pdf",
+    "page": 1,
+    "evidence": "AlphaTech Financial Report Document ID: FIN-2025-008 Reporting period: Financial year ended 31 December 2025 Financial highlights AlphaTech Holdings reported annual revenue of USD 120 million for the financial year ended 31 December 2025. Its reported operating profit was USD 18 million. Selected figures - Annual revenue: USD 120 million - Operating profit: USD 18 million - Logistics and infrastructure investment allocation: USD 12 million - Reporting currency: United States dollars (USD) The investment allocation includes planned technology upgrades and logistics network expansion. The figures in this training document are fictional and are intended only for testing document retrieval and question answering. The report was prepared by AlphaTech Holdings' fictional Finance and Strategy Department.",
+    "chunk_id": "67a2176f074e03c2_p1_c0"
+  },
+  {
+    "subject": "AlphaTech Holdings",
+    "relation": "REPORTING_CURRENCY",
+    "object": "USD",
+    "source": "tmpgxcu927r.pdf",
+    "page": 1,
+    "evidence": "AlphaTech Financial Report Document ID: FIN-2025-008 Reporting period: Financial year ended 31 December 2025 Financial highlights AlphaTech Holdings reported annual revenue of USD 120 million for the financial year ended 31 December 2025. Its reported operating profit was USD 18 million. Selected figures - Annual revenue: USD 120 million - Operating profit: USD 18 million - Logistics and infrastructure investment allocation: USD 12 million - Reporting currency: United States dollars (USD) The investment allocation includes planned technology upgrades and logistics network expansion. The figures in this training document are fictional and are intended only for testing document retrieval and question answering. The report was prepared by AlphaTech Holdings' fictional Finance and Strategy Department.",
+    "chunk_id": "67a2176f074e03c2_p1_c0"
+  },
+  {
+    "subject": "AlphaTech Holdings",
+    "relation": "REPORTING_PERIOD",
+    "object": "Financial year ended 31 December 2025",
+    "source": "tmpgxcu927r.pdf",
+    "page": 1,
+    "evidence": "AlphaTech Financial Report Document ID: FIN-2025-008 Reporting period: Financial year ended 31 December 2025 Financial highlights AlphaTech Holdings reported annual revenue of USD 120 million for the financial year ended 31 December 2025. Its reported operating profit was USD 18 million. Selected figures - Annual revenue: USD 120 million - Operating profit: USD 18 million - Logistics and infrastructure investment allocation: USD 12 million - Reporting currency: United States dollars (USD) The investment allocation includes planned technology upgrades and logistics network expansion. The figures in this training document are fictional and are intended only for testing document retrieval and question answering. The report was prepared by AlphaTech Holdings' fictional Finance and Strategy Department.",
+    "chunk_id": "67a2176f074e03c2_p1_c0"
+  },
+  {
+    "subject": "AlphaTech Holdings",
+    "relation": "PREPARED_BY",
+    "object": "Finance and Strategy Department",
+    "source": "tmpgxcu927r.pdf",
+    "page": 1,
+    "evidence": "AlphaTech Financial Report Document ID: FIN-2025-008 Reporting period: Financial year ended 31 December 2025 Financial highlights AlphaTech Holdings reported annual revenue of USD 120 million for the financial year ended 31 December 2025. Its reported operating profit was USD 18 million. Selected figures - Annual revenue: USD 120 million - Operating profit: USD 18 million - Logistics and infrastructure investment allocation: USD 12 million - Reporting currency: United States dollars (USD) The investment allocation includes planned technology upgrades and logistics network expansion. The figures in this training document are fictional and are intended only for testing document retrieval and question answering. The report was prepared by AlphaTech Holdings' fictional Finance and Strategy Department.",
+    "chunk_id": "67a2176f074e03c2_p1_c0"
+  },
+  {
+    "subject": "Vanguard Shipping Pte. Ltd.",
+    "relation": "LISTED_UNDER",
+    "object": "Trade-restriction notice",
+    "source": "tmpsg3murar.pdf",
+    "page": 1,
+    "evidence": "Regulatory Compliance Report Document ID: COMP-2025-031 Date: 21 May 2025 Compliance notice The compliance team recorded that Vanguard Shipping Pte. Ltd. was listed under a trade-restriction notice issued by the fictional International Trade Compliance Authority (ITCA) on 15 May 2025. The notice restricts specified transactions involving the company pending regulatory review. Recorded facts - Entity: Vanguard Shipping Pte. Ltd. - Status: Subject to trade restrictions - Notice date: 15 May 2025 - Issuing body: International Trade Compliance Authority (ITCA) - Review status: Pending The notice does not itself establish that every transaction involving the entity is prohibited. Any potential exposure must be assessed against the scope of the notice, applicable jurisdictions and the relevant transaction details. The compliance team recommends enhanced due diligence before entering into or renewing transactions involving Vanguard Shipping.",
+    "chunk_id": "eb68612e42357e92_p1_c0"
+  },
+  {
+    "subject": "Trade-restriction notice",
+    "relation": "ISSUED_BY",
+    "object": "International Trade Compliance Authority (ITCA)",
+    "source": "tmpsg3murar.pdf",
+    "page": 1,
+    "evidence": "Regulatory Compliance Report Document ID: COMP-2025-031 Date: 21 May 2025 Compliance notice The compliance team recorded that Vanguard Shipping Pte. Ltd. was listed under a trade-restriction notice issued by the fictional International Trade Compliance Authority (ITCA) on 15 May 2025. The notice restricts specified transactions involving the company pending regulatory review. Recorded facts - Entity: Vanguard Shipping Pte. Ltd. - Status: Subject to trade restrictions - Notice date: 15 May 2025 - Issuing body: International Trade Compliance Authority (ITCA) - Review status: Pending The notice does not itself establish that every transaction involving the entity is prohibited. Any potential exposure must be assessed against the scope of the notice, applicable jurisdictions and the relevant transaction details. The compliance team recommends enhanced due diligence before entering into or renewing transactions involving Vanguard Shipping.",
+    "chunk_id": "eb68612e42357e92_p1_c0"
+  },
+  {
+    "subject": "Trade-restriction notice",
+    "relation": "ISSUED_ON",
+    "object": "15 May 2025",
+    "source": "tmpsg3murar.pdf",
+    "page": 1,
+    "evidence": "Regulatory Compliance Report Document ID: COMP-2025-031 Date: 21 May 2025 Compliance notice The compliance team recorded that Vanguard Shipping Pte. Ltd. was listed under a trade-restriction notice issued by the fictional International Trade Compliance Authority (ITCA) on 15 May 2025. The notice restricts specified transactions involving the company pending regulatory review. Recorded facts - Entity: Vanguard Shipping Pte. Ltd. - Status: Subject to trade restrictions - Notice date: 15 May 2025 - Issuing body: International Trade Compliance Authority (ITCA) - Review status: Pending The notice does not itself establish that every transaction involving the entity is prohibited. Any potential exposure must be assessed against the scope of the notice, applicable jurisdictions and the relevant transaction details. The compliance team recommends enhanced due diligence before entering into or renewing transactions involving Vanguard Shipping.",
+    "chunk_id": "eb68612e42357e92_p1_c0"
+  },
+  {
+    "subject": "Vanguard Shipping Pte. Ltd.",
+    "relation": "SUBJECT_TO",
+    "object": "Trade restrictions",
+    "source": "tmpsg3murar.pdf",
+    "page": 1,
+    "evidence": "Regulatory Compliance Report Document ID: COMP-2025-031 Date: 21 May 2025 Compliance notice The compliance team recorded that Vanguard Shipping Pte. Ltd. was listed under a trade-restriction notice issued by the fictional International Trade Compliance Authority (ITCA) on 15 May 2025. The notice restricts specified transactions involving the company pending regulatory review. Recorded facts - Entity: Vanguard Shipping Pte. Ltd. - Status: Subject to trade restrictions - Notice date: 15 May 2025 - Issuing body: International Trade Compliance Authority (ITCA) - Review status: Pending The notice does not itself establish that every transaction involving the entity is prohibited. Any potential exposure must be assessed against the scope of the notice, applicable jurisdictions and the relevant transaction details. The compliance team recommends enhanced due diligence before entering into or renewing transactions involving Vanguard Shipping.",
+    "chunk_id": "eb68612e42357e92_p1_c0"
+  },
+  {
+    "subject": "Vanguard Shipping Pte. Ltd.",
+    "relation": "REVIEW_STATUS",
+    "object": "Pending",
+    "source": "tmpsg3murar.pdf",
+    "page": 1,
+    "evidence": "Regulatory Compliance Report Document ID: COMP-2025-031 Date: 21 May 2025 Compliance notice The compliance team recorded that Vanguard Shipping Pte. Ltd. was listed under a trade-restriction notice issued by the fictional International Trade Compliance Authority (ITCA) on 15 May 2025. The notice restricts specified transactions involving the company pending regulatory review. Recorded facts - Entity: Vanguard Shipping Pte. Ltd. - Status: Subject to trade restrictions - Notice date: 15 May 2025 - Issuing body: International Trade Compliance Authority (ITCA) - Review status: Pending The notice does not itself establish that every transaction involving the entity is prohibited. Any potential exposure must be assessed against the scope of the notice, applicable jurisdictions and the relevant transaction details. The compliance team recommends enhanced due diligence before entering into or renewing transactions involving Vanguard Shipping.",
+    "chunk_id": "eb68612e42357e92_p1_c0"
+  },
+  {
+    "subject": "AlphaTech Holdings",
+    "relation": "ACQUIRED",
+    "object": "Nexis Logistics Ltd.",
+    "source": "tmp8_opwazm.pdf",
+    "page": 1,
+    "evidence": "Company Acquisition Report Document ID: ACQ-2025-014 Date: 18 March 2025 Transaction overview AlphaTech Holdings completed the acquisition of a 65% controlling stake in Nexis Logistics Ltd. on 12 March 2025. The transaction gives AlphaTech majority ownership and the right to appoint three of the five members of Nexis Logistics' board. Company details AlphaTech Holdings is a technology and investment company headquartered in New Delhi, India. Nexis Logistics Ltd. is a logistics and supply-chain company headquartered in Mumbai, India. Transaction facts - Acquirer: AlphaTech Holdings - Acquired company: Nexis Logistics Ltd. - Ownership acquired: 65% - Completion date: 12 March 2025 - Transaction value: USD 48 million The acquisition was undertaken to expand AlphaTech's logistics and international supply-chain operations. The remaining 35% of Nexis Logistics is held by existing shareholders.",
+    "chunk_id": "2fe300815bff762d_p1_c0"
+  },
+  {
+    "subject": "AlphaTech Holdings",
+    "relation": "OWNERSHIP_PERCENTAGE",
+    "object": "65%",
+    "source": "tmp8_opwazm.pdf",
+    "page": 1,
+    "evidence": "Company Acquisition Report Document ID: ACQ-2025-014 Date: 18 March 2025 Transaction overview AlphaTech Holdings completed the acquisition of a 65% controlling stake in Nexis Logistics Ltd. on 12 March 2025. The transaction gives AlphaTech majority ownership and the right to appoint three of the five members of Nexis Logistics' board. Company details AlphaTech Holdings is a technology and investment company headquartered in New Delhi, India. Nexis Logistics Ltd. is a logistics and supply-chain company headquartered in Mumbai, India. Transaction facts - Acquirer: AlphaTech Holdings - Acquired company: Nexis Logistics Ltd. - Ownership acquired: 65% - Completion date: 12 March 2025 - Transaction value: USD 48 million The acquisition was undertaken to expand AlphaTech's logistics and international supply-chain operations. The remaining 35% of Nexis Logistics is held by existing shareholders.",
+    "chunk_id": "2fe300815bff762d_p1_c0"
+  },
+  {
+    "subject": "AlphaTech Holdings",
+    "relation": "HEADQUARTERED_IN",
+    "object": "New Delhi, India",
+    "source": "tmp8_opwazm.pdf",
+    "page": 1,
+    "evidence": "Company Acquisition Report Document ID: ACQ-2025-014 Date: 18 March 2025 Transaction overview AlphaTech Holdings completed the acquisition of a 65% controlling stake in Nexis Logistics Ltd. on 12 March 2025. The transaction gives AlphaTech majority ownership and the right to appoint three of the five members of Nexis Logistics' board. Company details AlphaTech Holdings is a technology and investment company headquartered in New Delhi, India. Nexis Logistics Ltd. is a logistics and supply-chain company headquartered in Mumbai, India. Transaction facts - Acquirer: AlphaTech Holdings - Acquired company: Nexis Logistics Ltd. - Ownership acquired: 65% - Completion date: 12 March 2025 - Transaction value: USD 48 million The acquisition was undertaken to expand AlphaTech's logistics and international supply-chain operations. The remaining 35% of Nexis Logistics is held by existing shareholders.",
+    "chunk_id": "2fe300815bff762d_p1_c0"
+  },
+  {
+    "subject": "Nexis Logistics Ltd.",
+    "relation": "HEADQUARTERED_IN",
+    "object": "Mumbai, India",
+    "source": "tmp8_opwazm.pdf",
+    "page": 1,
+    "evidence": "Company Acquisition Report Document ID: ACQ-2025-014 Date: 18 March 2025 Transaction overview AlphaTech Holdings completed the acquisition of a 65% controlling stake in Nexis Logistics Ltd. on 12 March 2025. The transaction gives AlphaTech majority ownership and the right to appoint three of the five members of Nexis Logistics' board. Company details AlphaTech Holdings is a technology and investment company headquartered in New Delhi, India. Nexis Logistics Ltd. is a logistics and supply-chain company headquartered in Mumbai, India. Transaction facts - Acquirer: AlphaTech Holdings - Acquired company: Nexis Logistics Ltd. - Ownership acquired: 65% - Completion date: 12 March 2025 - Transaction value: USD 48 million The acquisition was undertaken to expand AlphaTech's logistics and international supply-chain operations. The remaining 35% of Nexis Logistics is held by existing shareholders.",
+    "chunk_id": "2fe300815bff762d_p1_c0"
+  },
+  {
+    "subject": "AlphaTech Holdings",
+    "relation": "ACQUISITION_DATE",
+    "object": "12 March 2025",
+    "source": "tmp8_opwazm.pdf",
+    "page": 1,
+    "evidence": "Company Acquisition Report Document ID: ACQ-2025-014 Date: 18 March 2025 Transaction overview AlphaTech Holdings completed the acquisition of a 65% controlling stake in Nexis Logistics Ltd. on 12 March 2025. The transaction gives AlphaTech majority ownership and the right to appoint three of the five members of Nexis Logistics' board. Company details AlphaTech Holdings is a technology and investment company headquartered in New Delhi, India. Nexis Logistics Ltd. is a logistics and supply-chain company headquartered in Mumbai, India. Transaction facts - Acquirer: AlphaTech Holdings - Acquired company: Nexis Logistics Ltd. - Ownership acquired: 65% - Completion date: 12 March 2025 - Transaction value: USD 48 million The acquisition was undertaken to expand AlphaTech's logistics and international supply-chain operations. The remaining 35% of Nexis Logistics is held by existing shareholders.",
+    "chunk_id": "2fe300815bff762d_p1_c0"
+  },
+  {
+    "subject": "AlphaTech Holdings",
+    "relation": "TRANSACTION_VALUE",
+    "object": "USD 48 million",
+    "source": "tmp8_opwazm.pdf",
+    "page": 1,
+    "evidence": "Company Acquisition Report Document ID: ACQ-2025-014 Date: 18 March 2025 Transaction overview AlphaTech Holdings completed the acquisition of a 65% controlling stake in Nexis Logistics Ltd. on 12 March 2025. The transaction gives AlphaTech majority ownership and the right to appoint three of the five members of Nexis Logistics' board. Company details AlphaTech Holdings is a technology and investment company headquartered in New Delhi, India. Nexis Logistics Ltd. is a logistics and supply-chain company headquartered in Mumbai, India. Transaction facts - Acquirer: AlphaTech Holdings - Acquired company: Nexis Logistics Ltd. - Ownership acquired: 65% - Completion date: 12 March 2025 - Transaction value: USD 48 million The acquisition was undertaken to expand AlphaTech's logistics and international supply-chain operations. The remaining 35% of Nexis Logistics is held by existing shareholders.",
+    "chunk_id": "2fe300815bff762d_p1_c0"
+  },
+  {
+    "subject": "Nexis Logistics Ltd.",
+    "relation": "REMAINING_SHAREHOLDING",
+    "object": "35%",
+    "source": "tmp8_opwazm.pdf",
+    "page": 1,
+    "evidence": "Company Acquisition Report Document ID: ACQ-2025-014 Date: 18 March 2025 Transaction overview AlphaTech Holdings completed the acquisition of a 65% controlling stake in Nexis Logistics Ltd. on 12 March 2025. The transaction gives AlphaTech majority ownership and the right to appoint three of the five members of Nexis Logistics' board. Company details AlphaTech Holdings is a technology and investment company headquartered in New Delhi, India. Nexis Logistics Ltd. is a logistics and supply-chain company headquartered in Mumbai, India. Transaction facts - Acquirer: AlphaTech Holdings - Acquired company: Nexis Logistics Ltd. - Ownership acquired: 65% - Completion date: 12 March 2025 - Transaction value: USD 48 million The acquisition was undertaken to expand AlphaTech's logistics and international supply-chain operations. The remaining 35% of Nexis Logistics is held by existing shareholders.",
+    "chunk_id": "2fe300815bff762d_p1_c0"
+  },
+  {
+    "subject": "AlphaTech Holdings",
+    "relation": "REPORTED_ANNUAL_REVENUE",
+    "object": "USD 120 million",
+    "source": "tmpv_da4t_e.pdf",
+    "page": 1,
+    "evidence": "AlphaTech Financial Report Document ID: FIN-2025-008 Reporting period: Financial year ended 31 December 2025 Financial highlights AlphaTech Holdings reported annual revenue of USD 120 million for the financial year ended 31 December 2025. Its reported operating profit was USD 18 million. Selected figures - Annual revenue: USD 120 million - Operating profit: USD 18 million - Logistics and infrastructure investment allocation: USD 12 million - Reporting currency: United States dollars (USD) The investment allocation includes planned technology upgrades and logistics network expansion. The figures in this training document are fictional and are intended only for testing document retrieval and question answering. The report was prepared by AlphaTech Holdings' fictional Finance and Strategy Department.",
+    "chunk_id": "67a2176f074e03c2_p1_c0"
+  },
+  {
+    "subject": "AlphaTech Holdings",
+    "relation": "REPORTED_OPERATING_PROFIT",
+    "object": "USD 18 million",
+    "source": "tmpv_da4t_e.pdf",
+    "page": 1,
+    "evidence": "AlphaTech Financial Report Document ID: FIN-2025-008 Reporting period: Financial year ended 31 December 2025 Financial highlights AlphaTech Holdings reported annual revenue of USD 120 million for the financial year ended 31 December 2025. Its reported operating profit was USD 18 million. Selected figures - Annual revenue: USD 120 million - Operating profit: USD 18 million - Logistics and infrastructure investment allocation: USD 12 million - Reporting currency: United States dollars (USD) The investment allocation includes planned technology upgrades and logistics network expansion. The figures in this training document are fictional and are intended only for testing document retrieval and question answering. The report was prepared by AlphaTech Holdings' fictional Finance and Strategy Department.",
+    "chunk_id": "67a2176f074e03c2_p1_c0"
+  },
+  {
+    "subject": "AlphaTech Holdings",
+    "relation": "LOGISTICS_AND_INFRASTRUCTURE_INVESTMENT_ALLOCATION",
+    "object": "USD 12 million",
+    "source": "tmpv_da4t_e.pdf",
+    "page": 1,
+    "evidence": "AlphaTech Financial Report Document ID: FIN-2025-008 Reporting period: Financial year ended 31 December 2025 Financial highlights AlphaTech Holdings reported annual revenue of USD 120 million for the financial year ended 31 December 2025. Its reported operating profit was USD 18 million. Selected figures - Annual revenue: USD 120 million - Operating profit: USD 18 million - Logistics and infrastructure investment allocation: USD 12 million - Reporting currency: United States dollars (USD) The investment allocation includes planned technology upgrades and logistics network expansion. The figures in this training document are fictional and are intended only for testing document retrieval and question answering. The report was prepared by AlphaTech Holdings' fictional Finance and Strategy Department.",
+    "chunk_id": "67a2176f074e03c2_p1_c0"
+  },
+  {
+    "subject": "AlphaTech Holdings",
+    "relation": "REPORTING_CURRENCY",
+    "object": "USD",
+    "source": "tmpv_da4t_e.pdf",
+    "page": 1,
+    "evidence": "AlphaTech Financial Report Document ID: FIN-2025-008 Reporting period: Financial year ended 31 December 2025 Financial highlights AlphaTech Holdings reported annual revenue of USD 120 million for the financial year ended 31 December 2025. Its reported operating profit was USD 18 million. Selected figures - Annual revenue: USD 120 million - Operating profit: USD 18 million - Logistics and infrastructure investment allocation: USD 12 million - Reporting currency: United States dollars (USD) The investment allocation includes planned technology upgrades and logistics network expansion. The figures in this training document are fictional and are intended only for testing document retrieval and question answering. The report was prepared by AlphaTech Holdings' fictional Finance and Strategy Department.",
+    "chunk_id": "67a2176f074e03c2_p1_c0"
+  },
+  {
+    "subject": "Investment allocation",
+    "relation": "INCLUDES",
+    "object": "planned technology upgrades",
+    "source": "tmpv_da4t_e.pdf",
+    "page": 1,
+    "evidence": "AlphaTech Financial Report Document ID: FIN-2025-008 Reporting period: Financial year ended 31 December 2025 Financial highlights AlphaTech Holdings reported annual revenue of USD 120 million for the financial year ended 31 December 2025. Its reported operating profit was USD 18 million. Selected figures - Annual revenue: USD 120 million - Operating profit: USD 18 million - Logistics and infrastructure investment allocation: USD 12 million - Reporting currency: United States dollars (USD) The investment allocation includes planned technology upgrades and logistics network expansion. The figures in this training document are fictional and are intended only for testing document retrieval and question answering. The report was prepared by AlphaTech Holdings' fictional Finance and Strategy Department.",
+    "chunk_id": "67a2176f074e03c2_p1_c0"
+  },
+  {
+    "subject": "Investment allocation",
+    "relation": "INCLUDES",
+    "object": "logistics network expansion",
+    "source": "tmpv_da4t_e.pdf",
+    "page": 1,
+    "evidence": "AlphaTech Financial Report Document ID: FIN-2025-008 Reporting period: Financial year ended 31 December 2025 Financial highlights AlphaTech Holdings reported annual revenue of USD 120 million for the financial year ended 31 December 2025. Its reported operating profit was USD 18 million. Selected figures - Annual revenue: USD 120 million - Operating profit: USD 18 million - Logistics and infrastructure investment allocation: USD 12 million - Reporting currency: United States dollars (USD) The investment allocation includes planned technology upgrades and logistics network expansion. The figures in this training document are fictional and are intended only for testing document retrieval and question answering. The report was prepared by AlphaTech Holdings' fictional Finance and Strategy Department.",
+    "chunk_id": "67a2176f074e03c2_p1_c0"
+  },
+  {
+    "subject": "Report",
+    "relation": "PREPARED_BY",
+    "object": "AlphaTech Holdings' fictional Finance and Strategy Department",
+    "source": "tmpv_da4t_e.pdf",
+    "page": 1,
+    "evidence": "AlphaTech Financial Report Document ID: FIN-2025-008 Reporting period: Financial year ended 31 December 2025 Financial highlights AlphaTech Holdings reported annual revenue of USD 120 million for the financial year ended 31 December 2025. Its reported operating profit was USD 18 million. Selected figures - Annual revenue: USD 120 million - Operating profit: USD 18 million - Logistics and infrastructure investment allocation: USD 12 million - Reporting currency: United States dollars (USD) The investment allocation includes planned technology upgrades and logistics network expansion. The figures in this training document are fictional and are intended only for testing document retrieval and question answering. The report was prepared by AlphaTech Holdings' fictional Finance and Strategy Department.",
+    "chunk_id": "67a2176f074e03c2_p1_c0"
+  },
+  {
+    "subject": "Vanguard Shipping Pte. Ltd.",
+    "relation": "LISTED_UNDER",
+    "object": "trade-restriction notice",
+    "source": "tmpb7mg4geo.pdf",
+    "page": 1,
+    "evidence": "Regulatory Compliance Report Document ID: COMP-2025-031 Date: 21 May 2025 Compliance notice The compliance team recorded that Vanguard Shipping Pte. Ltd. was listed under a trade-restriction notice issued by the fictional International Trade Compliance Authority (ITCA) on 15 May 2025. The notice restricts specified transactions involving the company pending regulatory review. Recorded facts - Entity: Vanguard Shipping Pte. Ltd. - Status: Subject to trade restrictions - Notice date: 15 May 2025 - Issuing body: International Trade Compliance Authority (ITCA) - Review status: Pending The notice does not itself establish that every transaction involving the entity is prohibited. Any potential exposure must be assessed against the scope of the notice, applicable jurisdictions and the relevant transaction details. The compliance team recommends enhanced due diligence before entering into or renewing transactions involving Vanguard Shipping.",
+    "chunk_id": "eb68612e42357e92_p1_c0"
+  },
+  {
+    "subject": "trade-restriction notice",
+    "relation": "ISSUED_BY",
+    "object": "International Trade Compliance Authority",
+    "source": "tmpb7mg4geo.pdf",
+    "page": 1,
+    "evidence": "Regulatory Compliance Report Document ID: COMP-2025-031 Date: 21 May 2025 Compliance notice The compliance team recorded that Vanguard Shipping Pte. Ltd. was listed under a trade-restriction notice issued by the fictional International Trade Compliance Authority (ITCA) on 15 May 2025. The notice restricts specified transactions involving the company pending regulatory review. Recorded facts - Entity: Vanguard Shipping Pte. Ltd. - Status: Subject to trade restrictions - Notice date: 15 May 2025 - Issuing body: International Trade Compliance Authority (ITCA) - Review status: Pending The notice does not itself establish that every transaction involving the entity is prohibited. Any potential exposure must be assessed against the scope of the notice, applicable jurisdictions and the relevant transaction details. The compliance team recommends enhanced due diligence before entering into or renewing transactions involving Vanguard Shipping.",
+    "chunk_id": "eb68612e42357e92_p1_c0"
+  },
+  {
+    "subject": "trade-restriction notice",
+    "relation": "ISSUED_ON",
+    "object": "15 May 2025",
+    "source": "tmpb7mg4geo.pdf",
+    "page": 1,
+    "evidence": "Regulatory Compliance Report Document ID: COMP-2025-031 Date: 21 May 2025 Compliance notice The compliance team recorded that Vanguard Shipping Pte. Ltd. was listed under a trade-restriction notice issued by the fictional International Trade Compliance Authority (ITCA) on 15 May 2025. The notice restricts specified transactions involving the company pending regulatory review. Recorded facts - Entity: Vanguard Shipping Pte. Ltd. - Status: Subject to trade restrictions - Notice date: 15 May 2025 - Issuing body: International Trade Compliance Authority (ITCA) - Review status: Pending The notice does not itself establish that every transaction involving the entity is prohibited. Any potential exposure must be assessed against the scope of the notice, applicable jurisdictions and the relevant transaction details. The compliance team recommends enhanced due diligence before entering into or renewing transactions involving Vanguard Shipping.",
+    "chunk_id": "eb68612e42357e92_p1_c0"
+  },
+  {
+    "subject": "Vanguard Shipping Pte. Ltd.",
+    "relation": "SUBJECT_TO",
+    "object": "trade restrictions",
+    "source": "tmpb7mg4geo.pdf",
+    "page": 1,
+    "evidence": "Regulatory Compliance Report Document ID: COMP-2025-031 Date: 21 May 2025 Compliance notice The compliance team recorded that Vanguard Shipping Pte. Ltd. was listed under a trade-restriction notice issued by the fictional International Trade Compliance Authority (ITCA) on 15 May 2025. The notice restricts specified transactions involving the company pending regulatory review. Recorded facts - Entity: Vanguard Shipping Pte. Ltd. - Status: Subject to trade restrictions - Notice date: 15 May 2025 - Issuing body: International Trade Compliance Authority (ITCA) - Review status: Pending The notice does not itself establish that every transaction involving the entity is prohibited. Any potential exposure must be assessed against the scope of the notice, applicable jurisdictions and the relevant transaction details. The compliance team recommends enhanced due diligence before entering into or renewing transactions involving Vanguard Shipping.",
+    "chunk_id": "eb68612e42357e92_p1_c0"
+  },
+  {
+    "subject": "Vanguard Shipping Pte. Ltd.",
+    "relation": "REVIEW_STATUS",
+    "object": "Pending",
+    "source": "tmpb7mg4geo.pdf",
+    "page": 1,
+    "evidence": "Regulatory Compliance Report Document ID: COMP-2025-031 Date: 21 May 2025 Compliance notice The compliance team recorded that Vanguard Shipping Pte. Ltd. was listed under a trade-restriction notice issued by the fictional International Trade Compliance Authority (ITCA) on 15 May 2025. The notice restricts specified transactions involving the company pending regulatory review. Recorded facts - Entity: Vanguard Shipping Pte. Ltd. - Status: Subject to trade restrictions - Notice date: 15 May 2025 - Issuing body: International Trade Compliance Authority (ITCA) - Review status: Pending The notice does not itself establish that every transaction involving the entity is prohibited. Any potential exposure must be assessed against the scope of the notice, applicable jurisdictions and the relevant transaction details. The compliance team recommends enhanced due diligence before entering into or renewing transactions involving Vanguard Shipping.",
+    "chunk_id": "eb68612e42357e92_p1_c0"
+  },
+  {
+    "subject": "compliance team",
+    "relation": "RECOMMENDS",
+    "object": "enhanced due diligence",
+    "source": "tmpb7mg4geo.pdf",
+    "page": 1,
+    "evidence": "Regulatory Compliance Report Document ID: COMP-2025-031 Date: 21 May 2025 Compliance notice The compliance team recorded that Vanguard Shipping Pte. Ltd. was listed under a trade-restriction notice issued by the fictional International Trade Compliance Authority (ITCA) on 15 May 2025. The notice restricts specified transactions involving the company pending regulatory review. Recorded facts - Entity: Vanguard Shipping Pte. Ltd. - Status: Subject to trade restrictions - Notice date: 15 May 2025 - Issuing body: International Trade Compliance Authority (ITCA) - Review status: Pending The notice does not itself establish that every transaction involving the entity is prohibited. Any potential exposure must be assessed against the scope of the notice, applicable jurisdictions and the relevant transaction details. The compliance team recommends enhanced due diligence before entering into or renewing transactions involving Vanguard Shipping.",
+    "chunk_id": "eb68612e42357e92_p1_c0"
+  },
+  {
+    "subject": "Nexis Logistics Ltd.",
+    "relation": "PARTNERED_WITH",
+    "object": "Vanguard Shipping Pte. Ltd.",
+    "source": "tmpjhy_tscy.pdf",
+    "page": 1,
+    "evidence": "Supply Chain Partnership Report Document ID: SCP-2025-022 Date: 7 April 2025 Partnership overview Nexis Logistics Ltd. entered into a maritime supply-chain partnership with Vanguard Shipping Pte. Ltd. on 2 April 2025. Under the agreement, Vanguard Shipping provides ocean freight capacity and port coordination for selected Nexis Logistics routes. Relationship details - Logistics company: Nexis Logistics Ltd. - Shipping partner: Vanguard Shipping Pte. Ltd. - Relationship: Maritime supply-chain partnership - Agreement date: 2 April 2025 - Initial term: Three years Vanguard Shipping is headquartered in Singapore and operates shipping routes across Southeast Asia, South Asia and the Middle East. Nexis Logistics manages freight forwarding and warehousing services for its enterprise customers. The agreement is reviewed quarterly by the procurement and compliance teams of both companies.",
+    "chunk_id": "6660199925e58991_p1_c0"
+  },
+  {
+    "subject": "Nexis Logistics Ltd.",
+    "relation": "PARTNERSHIP_DATE",
+    "object": "2 April 2025",
+    "source": "tmpjhy_tscy.pdf",
+    "page": 1,
+    "evidence": "Supply Chain Partnership Report Document ID: SCP-2025-022 Date: 7 April 2025 Partnership overview Nexis Logistics Ltd. entered into a maritime supply-chain partnership with Vanguard Shipping Pte. Ltd. on 2 April 2025. Under the agreement, Vanguard Shipping provides ocean freight capacity and port coordination for selected Nexis Logistics routes. Relationship details - Logistics company: Nexis Logistics Ltd. - Shipping partner: Vanguard Shipping Pte. Ltd. - Relationship: Maritime supply-chain partnership - Agreement date: 2 April 2025 - Initial term: Three years Vanguard Shipping is headquartered in Singapore and operates shipping routes across Southeast Asia, South Asia and the Middle East. Nexis Logistics manages freight forwarding and warehousing services for its enterprise customers. The agreement is reviewed quarterly by the procurement and compliance teams of both companies.",
+    "chunk_id": "6660199925e58991_p1_c0"
+  },
+  {
+    "subject": "Vanguard Shipping Pte. Ltd.",
+    "relation": "PROVIDES",
+    "object": "ocean freight capacity",
+    "source": "tmpjhy_tscy.pdf",
+    "page": 1,
+    "evidence": "Supply Chain Partnership Report Document ID: SCP-2025-022 Date: 7 April 2025 Partnership overview Nexis Logistics Ltd. entered into a maritime supply-chain partnership with Vanguard Shipping Pte. Ltd. on 2 April 2025. Under the agreement, Vanguard Shipping provides ocean freight capacity and port coordination for selected Nexis Logistics routes. Relationship details - Logistics company: Nexis Logistics Ltd. - Shipping partner: Vanguard Shipping Pte. Ltd. - Relationship: Maritime supply-chain partnership - Agreement date: 2 April 2025 - Initial term: Three years Vanguard Shipping is headquartered in Singapore and operates shipping routes across Southeast Asia, South Asia and the Middle East. Nexis Logistics manages freight forwarding and warehousing services for its enterprise customers. The agreement is reviewed quarterly by the procurement and compliance teams of both companies.",
+    "chunk_id": "6660199925e58991_p1_c0"
+  },
+  {
+    "subject": "Vanguard Shipping Pte. Ltd.",
+    "relation": "PROVIDES",
+    "object": "port coordination",
+    "source": "tmpjhy_tscy.pdf",
+    "page": 1,
+    "evidence": "Supply Chain Partnership Report Document ID: SCP-2025-022 Date: 7 April 2025 Partnership overview Nexis Logistics Ltd. entered into a maritime supply-chain partnership with Vanguard Shipping Pte. Ltd. on 2 April 2025. Under the agreement, Vanguard Shipping provides ocean freight capacity and port coordination for selected Nexis Logistics routes. Relationship details - Logistics company: Nexis Logistics Ltd. - Shipping partner: Vanguard Shipping Pte. Ltd. - Relationship: Maritime supply-chain partnership - Agreement date: 2 April 2025 - Initial term: Three years Vanguard Shipping is headquartered in Singapore and operates shipping routes across Southeast Asia, South Asia and the Middle East. Nexis Logistics manages freight forwarding and warehousing services for its enterprise customers. The agreement is reviewed quarterly by the procurement and compliance teams of both companies.",
+    "chunk_id": "6660199925e58991_p1_c0"
+  },
+  {
+    "subject": "Vanguard Shipping Pte. Ltd.",
+    "relation": "HEADQUARTERED_IN",
+    "object": "Singapore",
+    "source": "tmpjhy_tscy.pdf",
+    "page": 1,
+    "evidence": "Supply Chain Partnership Report Document ID: SCP-2025-022 Date: 7 April 2025 Partnership overview Nexis Logistics Ltd. entered into a maritime supply-chain partnership with Vanguard Shipping Pte. Ltd. on 2 April 2025. Under the agreement, Vanguard Shipping provides ocean freight capacity and port coordination for selected Nexis Logistics routes. Relationship details - Logistics company: Nexis Logistics Ltd. - Shipping partner: Vanguard Shipping Pte. Ltd. - Relationship: Maritime supply-chain partnership - Agreement date: 2 April 2025 - Initial term: Three years Vanguard Shipping is headquartered in Singapore and operates shipping routes across Southeast Asia, South Asia and the Middle East. Nexis Logistics manages freight forwarding and warehousing services for its enterprise customers. The agreement is reviewed quarterly by the procurement and compliance teams of both companies.",
+    "chunk_id": "6660199925e58991_p1_c0"
+  },
+  {
+    "subject": "Vanguard Shipping Pte. Ltd.",
+    "relation": "OPERATES_IN",
+    "object": "Southeast Asia",
+    "source": "tmpjhy_tscy.pdf",
+    "page": 1,
+    "evidence": "Supply Chain Partnership Report Document ID: SCP-2025-022 Date: 7 April 2025 Partnership overview Nexis Logistics Ltd. entered into a maritime supply-chain partnership with Vanguard Shipping Pte. Ltd. on 2 April 2025. Under the agreement, Vanguard Shipping provides ocean freight capacity and port coordination for selected Nexis Logistics routes. Relationship details - Logistics company: Nexis Logistics Ltd. - Shipping partner: Vanguard Shipping Pte. Ltd. - Relationship: Maritime supply-chain partnership - Agreement date: 2 April 2025 - Initial term: Three years Vanguard Shipping is headquartered in Singapore and operates shipping routes across Southeast Asia, South Asia and the Middle East. Nexis Logistics manages freight forwarding and warehousing services for its enterprise customers. The agreement is reviewed quarterly by the procurement and compliance teams of both companies.",
+    "chunk_id": "6660199925e58991_p1_c0"
+  },
+  {
+    "subject": "Vanguard Shipping Pte. Ltd.",
+    "relation": "OPERATES_IN",
+    "object": "South Asia",
+    "source": "tmpjhy_tscy.pdf",
+    "page": 1,
+    "evidence": "Supply Chain Partnership Report Document ID: SCP-2025-022 Date: 7 April 2025 Partnership overview Nexis Logistics Ltd. entered into a maritime supply-chain partnership with Vanguard Shipping Pte. Ltd. on 2 April 2025. Under the agreement, Vanguard Shipping provides ocean freight capacity and port coordination for selected Nexis Logistics routes. Relationship details - Logistics company: Nexis Logistics Ltd. - Shipping partner: Vanguard Shipping Pte. Ltd. - Relationship: Maritime supply-chain partnership - Agreement date: 2 April 2025 - Initial term: Three years Vanguard Shipping is headquartered in Singapore and operates shipping routes across Southeast Asia, South Asia and the Middle East. Nexis Logistics manages freight forwarding and warehousing services for its enterprise customers. The agreement is reviewed quarterly by the procurement and compliance teams of both companies.",
+    "chunk_id": "6660199925e58991_p1_c0"
+  },
+  {
+    "subject": "Vanguard Shipping Pte. Ltd.",
+    "relation": "OPERATES_IN",
+    "object": "Middle East",
+    "source": "tmpjhy_tscy.pdf",
+    "page": 1,
+    "evidence": "Supply Chain Partnership Report Document ID: SCP-2025-022 Date: 7 April 2025 Partnership overview Nexis Logistics Ltd. entered into a maritime supply-chain partnership with Vanguard Shipping Pte. Ltd. on 2 April 2025. Under the agreement, Vanguard Shipping provides ocean freight capacity and port coordination for selected Nexis Logistics routes. Relationship details - Logistics company: Nexis Logistics Ltd. - Shipping partner: Vanguard Shipping Pte. Ltd. - Relationship: Maritime supply-chain partnership - Agreement date: 2 April 2025 - Initial term: Three years Vanguard Shipping is headquartered in Singapore and operates shipping routes across Southeast Asia, South Asia and the Middle East. Nexis Logistics manages freight forwarding and warehousing services for its enterprise customers. The agreement is reviewed quarterly by the procurement and compliance teams of both companies.",
+    "chunk_id": "6660199925e58991_p1_c0"
+  },
+  {
+    "subject": "Nexis Logistics Ltd.",
+    "relation": "MANAGES",
+    "object": "freight forwarding",
+    "source": "tmpjhy_tscy.pdf",
+    "page": 1,
+    "evidence": "Supply Chain Partnership Report Document ID: SCP-2025-022 Date: 7 April 2025 Partnership overview Nexis Logistics Ltd. entered into a maritime supply-chain partnership with Vanguard Shipping Pte. Ltd. on 2 April 2025. Under the agreement, Vanguard Shipping provides ocean freight capacity and port coordination for selected Nexis Logistics routes. Relationship details - Logistics company: Nexis Logistics Ltd. - Shipping partner: Vanguard Shipping Pte. Ltd. - Relationship: Maritime supply-chain partnership - Agreement date: 2 April 2025 - Initial term: Three years Vanguard Shipping is headquartered in Singapore and operates shipping routes across Southeast Asia, South Asia and the Middle East. Nexis Logistics manages freight forwarding and warehousing services for its enterprise customers. The agreement is reviewed quarterly by the procurement and compliance teams of both companies.",
+    "chunk_id": "6660199925e58991_p1_c0"
+  },
+  {
+    "subject": "Nexis Logistics Ltd.",
+    "relation": "MANAGES",
+    "object": "warehousing services",
+    "source": "tmpjhy_tscy.pdf",
+    "page": 1,
+    "evidence": "Supply Chain Partnership Report Document ID: SCP-2025-022 Date: 7 April 2025 Partnership overview Nexis Logistics Ltd. entered into a maritime supply-chain partnership with Vanguard Shipping Pte. Ltd. on 2 April 2025. Under the agreement, Vanguard Shipping provides ocean freight capacity and port coordination for selected Nexis Logistics routes. Relationship details - Logistics company: Nexis Logistics Ltd. - Shipping partner: Vanguard Shipping Pte. Ltd. - Relationship: Maritime supply-chain partnership - Agreement date: 2 April 2025 - Initial term: Three years Vanguard Shipping is headquartered in Singapore and operates shipping routes across Southeast Asia, South Asia and the Middle East. Nexis Logistics manages freight forwarding and warehousing services for its enterprise customers. The agreement is reviewed quarterly by the procurement and compliance teams of both companies.",
+    "chunk_id": "6660199925e58991_p1_c0"
+  },
+  {
+    "subject": "Agreement",
+    "relation": "REVIEWED_BY",
+    "object": "procurement and compliance teams of both companies",
+    "source": "tmpjhy_tscy.pdf",
+    "page": 1,
+    "evidence": "Supply Chain Partnership Report Document ID: SCP-2025-022 Date: 7 April 2025 Partnership overview Nexis Logistics Ltd. entered into a maritime supply-chain partnership with Vanguard Shipping Pte. Ltd. on 2 April 2025. Under the agreement, Vanguard Shipping provides ocean freight capacity and port coordination for selected Nexis Logistics routes. Relationship details - Logistics company: Nexis Logistics Ltd. - Shipping partner: Vanguard Shipping Pte. Ltd. - Relationship: Maritime supply-chain partnership - Agreement date: 2 April 2025 - Initial term: Three years Vanguard Shipping is headquartered in Singapore and operates shipping routes across Southeast Asia, South Asia and the Middle East. Nexis Logistics manages freight forwarding and warehousing services for its enterprise customers. The agreement is reviewed quarterly by the procurement and compliance teams of both companies.",
+    "chunk_id": "6660199925e58991_p1_c0"
+  }
+]
