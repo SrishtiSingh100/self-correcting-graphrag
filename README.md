@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Self-Correcting GraphRAG
 
 A compact, local-first demonstration of a GraphRAG pipeline combining document ingestion, LLM-based subject-relation-object extraction, an in-memory Knowledge Graph, TF-IDF cosine similarity, pure-Python BM25, bounded BFS traversal, answer generation, claim verification, and bounded self-correction.
@@ -66,3 +67,7 @@ The default model string in `src/config.py` mirrors the identifier written in th
 - The LLM-based verifier is a model judgement, not a formal proof of truth. A faithfulness score does not establish that the source document itself is correct.
 - This is an educational/reference implementation. Validate model output, access control, privacy, error handling and evaluation on representative data before production use.
 - `src/evaluate.py` provides a small comparison helper; it is not a reproduction of the report's historical 50-query benchmark.
+=======
+# self-correcting-graphrag
+Self-Correcting GraphRAG with Hybrid Retrieval, Knowledge Graphs and Faithfulness Verification
+>>>>>>> 00ef60a8bcf17cd7a5bbfb022fc2aab010bf070e
